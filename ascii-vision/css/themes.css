@@ -1,0 +1,335 @@
+/* ========================================
+   ASCII Vision Desktop - Theme Definitions v2
+   ======================================== */
+
+/* ========================================
+   DARK THEME (Default)
+   ======================================== */
+[data-theme="dark"] {
+    --bg-primary: #0b0b14;
+    --bg-secondary: #111122;
+    --bg-tertiary: #181830;
+    --bg-toolbar: rgba(11, 11, 20, 0.9);
+    --bg-hover: rgba(255, 255, 255, 0.05);
+    --bg-upload: rgba(255, 255, 255, 0.015);
+    --bg-upload-hover: rgba(99, 102, 241, 0.06);
+    --bg-toast: #181830;
+    --bg-scrollbar: rgba(255, 255, 255, 0.08);
+    --bg-scrollbar-hover: rgba(255, 255, 255, 0.15);
+    --bg-slider-track: rgba(255, 255, 255, 0.06);
+
+    --text-primary: #e8e8f4;
+    --text-secondary: #9898b0;
+    --text-tertiary: #585870;
+    --text-quaternary: #383850;
+
+    --border-color: rgba(255, 255, 255, 0.06);
+    --border-dashed: rgba(255, 255, 255, 0.1);
+
+    --accent-primary: #6366f1;
+    --accent-bg: rgba(99, 102, 241, 0.08);
+    --accent-border: rgba(99, 102, 241, 0.2);
+    --accent-shadow: rgba(99, 102, 241, 0.25);
+    --accent-gradient: linear-gradient(135deg, rgba(99, 102, 241, 0.05), rgba(168, 85, 247, 0.05));
+
+    --success: #22c55e;
+    --success-bg: rgba(34, 197, 94, 0.06);
+    --warning: #f59e0b;
+    --warning-bg: rgba(245, 158, 11, 0.06);
+    --danger: #ef4444;
+    --danger-bg: rgba(239, 68, 68, 0.06);
+}
+
+/* ========================================
+   LIGHT THEME
+   ======================================== */
+[data-theme="light"] {
+    --bg-primary: #f4f5f7;
+    --bg-secondary: #ffffff;
+    --bg-tertiary: #eef0f4;
+    --bg-toolbar: rgba(255, 255, 255, 0.85);
+    --bg-hover: rgba(0, 0, 0, 0.04);
+    --bg-upload: rgba(0, 0, 0, 0.01);
+    --bg-upload-hover: rgba(99, 102, 241, 0.03);
+    --bg-toast: #ffffff;
+    --bg-scrollbar: rgba(0, 0, 0, 0.1);
+    --bg-scrollbar-hover: rgba(0, 0, 0, 0.2);
+    --bg-slider-track: rgba(0, 0, 0, 0.06);
+
+    --text-primary: #111827;
+    --text-secondary: #6b7280;
+    --text-tertiary: #9ca3af;
+    --text-quaternary: #d1d5db;
+
+    --border-color: rgba(0, 0, 0, 0.08);
+    --border-dashed: rgba(0, 0, 0, 0.15);
+
+    --accent-primary: #4f46e5;
+    --accent-bg: rgba(79, 70, 229, 0.06);
+    --accent-border: rgba(79, 70, 229, 0.2);
+    --accent-shadow: rgba(79, 70, 229, 0.15);
+    --accent-gradient: linear-gradient(135deg, rgba(79, 70, 229, 0.03), rgba(124, 58, 237, 0.03));
+
+    --success: #16a34a;
+    --success-bg: rgba(22, 163, 74, 0.05);
+    --warning: #d97706;
+    --warning-bg: rgba(217, 119, 6, 0.05);
+    --danger: #dc2626;
+    --danger-bg: rgba(220, 38, 38, 0.05);
+}
+
+[data-theme="light"] .toolbar {
+    border-bottom-color: rgba(0, 0, 0, 0.06);
+}
+
+[data-theme="light"] .panel-left {
+    border-right-color: rgba(0, 0, 0, 0.06);
+}
+
+[data-theme="light"] .panel-right {
+    border-left-color: rgba(0, 0, 0, 0.06);
+}
+
+[data-theme="light"] .preview-container canvas {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+[data-theme="light"] .splash-loader {
+    background: #f4f5f7;
+}
+
+[data-theme="light"] .status-dot {
+    box-shadow: 0 0 4px var(--success);
+}
+
+/* ========================================
+   HACKER THEME
+   ======================================== */
+[data-theme="hacker"] {
+    --bg-primary: #050505;
+    --bg-secondary: #0a0a0a;
+    --bg-tertiary: #0f0f0f;
+    --bg-toolbar: rgba(5, 5, 5, 0.95);
+    --bg-hover: rgba(0, 255, 65, 0.05);
+    --bg-upload: rgba(0, 255, 65, 0.01);
+    --bg-upload-hover: rgba(0, 255, 65, 0.06);
+    --bg-toast: #0a0a0a;
+    --bg-scrollbar: rgba(0, 255, 65, 0.1);
+    --bg-scrollbar-hover: rgba(0, 255, 65, 0.2);
+    --bg-slider-track: rgba(0, 255, 65, 0.08);
+
+    --text-primary: #00ff41;
+    --text-secondary: #00cc33;
+    --text-tertiary: #005511;
+    --text-quaternary: #003308;
+
+    --border-color: rgba(0, 255, 65, 0.1);
+    --border-dashed: rgba(0, 255, 65, 0.2);
+
+    --accent-primary: #00ff41;
+    --accent-bg: rgba(0, 255, 65, 0.06);
+    --accent-border: rgba(0, 255, 65, 0.2);
+    --accent-shadow: rgba(0, 255, 65, 0.2);
+    --accent-gradient: linear-gradient(135deg, rgba(0, 255, 65, 0.03), rgba(0, 200, 50, 0.03));
+
+    --success: #00ff41;
+    --success-bg: rgba(0, 255, 65, 0.05);
+    --warning: #ccff00;
+    --warning-bg: rgba(204, 255, 0, 0.05);
+    --danger: #ff0040;
+    --danger-bg: rgba(255, 0, 64, 0.05);
+}
+
+[data-theme="hacker"] .toolbar {
+    border-bottom-color: rgba(0, 255, 65, 0.08);
+}
+
+[data-theme="hacker"] .panel-left {
+    border-right-color: rgba(0, 255, 65, 0.08);
+}
+
+[data-theme="hacker"] .panel-right {
+    border-left-color: rgba(0, 255, 65, 0.08);
+}
+
+[data-theme="hacker"] .logo-diamond {
+    filter: drop-shadow(0 0 8px rgba(0, 255, 65, 0.5));
+}
+
+[data-theme="hacker"] .empty-ascii-art pre {
+    text-shadow: 0 0 20px rgba(0, 255, 65, 0.5);
+}
+
+[data-theme="hacker"] .ascii-container pre {
+    color: #00ff41;
+    text-shadow: 0 0 2px rgba(0, 255, 65, 0.25);
+}
+
+[data-theme="hacker"] .slider::-webkit-slider-thumb {
+    box-shadow: 0 0 8px rgba(0, 255, 65, 0.4), 0 0 0 2px var(--bg-primary);
+}
+
+[data-theme="hacker"] .toolbar-btn:hover {
+    box-shadow: 0 0 10px rgba(0, 255, 65, 0.1);
+}
+
+[data-theme="hacker"] .preset-btn.active,
+[data-theme="hacker"] .res-btn.active,
+[data-theme="hacker"] .color-btn.active {
+    text-shadow: 0 0 6px rgba(0, 255, 65, 0.3);
+}
+
+[data-theme="hacker"] .toast {
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5), 0 0 20px rgba(0, 255, 65, 0.08);
+}
+
+[data-theme="hacker"] .splash-ascii {
+    text-shadow: 0 0 30px rgba(0, 255, 65, 0.6);
+}
+
+[data-theme="hacker"] .splash-bar-fill {
+    box-shadow: 0 0 15px rgba(0, 255, 65, 0.5);
+}
+
+[data-theme="hacker"] .status-dot {
+    background: #00ff41;
+    box-shadow: 0 0 8px rgba(0, 255, 65, 0.6);
+}
+
+[data-theme="hacker"] body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    pointer-events: none;
+    z-index: 9998;
+    background: radial-gradient(ellipse at center, transparent 0%, rgba(0, 0, 0, 0.3) 100%);
+}
+
+/* ========================================
+   RETRO TERMINAL THEME
+   ======================================== */
+[data-theme="retro"] {
+    --bg-primary: #120800;
+    --bg-secondary: #1a0e00;
+    --bg-tertiary: #241400;
+    --bg-toolbar: rgba(18, 8, 0, 0.95);
+    --bg-hover: rgba(255, 140, 0, 0.06);
+    --bg-upload: rgba(255, 140, 0, 0.01);
+    --bg-upload-hover: rgba(255, 140, 0, 0.08);
+    --bg-toast: #1a0e00;
+    --bg-scrollbar: rgba(255, 140, 0, 0.12);
+    --bg-scrollbar-hover: rgba(255, 140, 0, 0.25);
+    --bg-slider-track: rgba(255, 140, 0, 0.08);
+
+    --text-primary: #ff8c00;
+    --text-secondary: #cc7000;
+    --text-tertiary: #664400;
+    --text-quaternary: #332200;
+
+    --border-color: rgba(255, 140, 0, 0.12);
+    --border-dashed: rgba(255, 140, 0, 0.2);
+
+    --accent-primary: #ff8c00;
+    --accent-bg: rgba(255, 140, 0, 0.08);
+    --accent-border: rgba(255, 140, 0, 0.25);
+    --accent-shadow: rgba(255, 140, 0, 0.25);
+    --accent-gradient: linear-gradient(135deg, rgba(255, 140, 0, 0.03), rgba(255, 100, 0, 0.03));
+
+    --success: #ff8c00;
+    --success-bg: rgba(255, 140, 0, 0.06);
+    --warning: #ffaa33;
+    --warning-bg: rgba(255, 170, 51, 0.06);
+    --danger: #ff4400;
+    --danger-bg: rgba(255, 68, 0, 0.06);
+}
+
+[data-theme="retro"] .toolbar {
+    border-bottom-color: rgba(255, 140, 0, 0.1);
+}
+
+[data-theme="retro"] .panel-left {
+    border-right-color: rgba(255, 140, 0, 0.1);
+}
+
+[data-theme="retro"] .panel-right {
+    border-left-color: rgba(255, 140, 0, 0.1);
+}
+
+[data-theme="retro"] .logo-diamond {
+    filter: drop-shadow(0 0 8px rgba(255, 140, 0, 0.5));
+}
+
+[data-theme="retro"] .empty-ascii-art pre {
+    text-shadow: 0 0 20px rgba(255, 140, 0, 0.5);
+}
+
+[data-theme="retro"] .ascii-container pre {
+    color: #ff8c00;
+    text-shadow: 0 0 2px rgba(255, 140, 0, 0.25);
+}
+
+[data-theme="retro"] .slider::-webkit-slider-thumb {
+    box-shadow: 0 0 8px rgba(255, 140, 0, 0.4), 0 0 0 2px var(--bg-primary);
+}
+
+[data-theme="retro"] .toolbar-btn:hover {
+    box-shadow: 0 0 10px rgba(255, 140, 0, 0.1);
+}
+
+[data-theme="retro"] .preset-btn.active,
+[data-theme="retro"] .res-btn.active,
+[data-theme="retro"] .color-btn.active {
+    text-shadow: 0 0 6px rgba(255, 140, 0, 0.3);
+}
+
+[data-theme="retro"] .toast {
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5), 0 0 20px rgba(255, 140, 0, 0.08);
+}
+
+[data-theme="retro"] .splash-ascii {
+    text-shadow: 0 0 30px rgba(255, 140, 0, 0.6);
+}
+
+[data-theme="retro"] .splash-bar-fill {
+    box-shadow: 0 0 15px rgba(255, 140, 0, 0.5);
+}
+
+[data-theme="retro"] .status-dot {
+    background: #ff8c00;
+    box-shadow: 0 0 8px rgba(255, 140, 0, 0.6);
+}
+
+[data-theme="retro"] body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    pointer-events: none;
+    z-index: 9998;
+    background: radial-gradient(ellipse at center, transparent 0%, rgba(0, 0, 0, 0.35) 100%);
+}
+
+/* Retro theme auto CRT scanlines */
+[data-theme="retro"] body::after {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    pointer-events: none;
+    z-index: 9999;
+    background: repeating-linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.1) 0px,
+        rgba(0, 0, 0, 0.1) 1px,
+        transparent 1px,
+        transparent 3px
+    );
+    mix-blend-mode: multiply;
+}
